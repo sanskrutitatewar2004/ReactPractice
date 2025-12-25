@@ -1,0 +1,34 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+
+
+.light{
+  display: flex;
+    background-color:rgb(236, 198, 28);
+    justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+}
+
+.dark{
+   display: flex;
+    background-color:rgb(175, 240, 78);
+    justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+
+}
+.nav2{
+  display: flex;
+  gap: 30px;
+}
